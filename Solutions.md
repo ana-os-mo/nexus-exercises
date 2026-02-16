@@ -10,7 +10,10 @@ This guide provides detailed step-by-step solutions for the Nexus exercises. Eac
 
 **Solution:**
 
-If you need to install Nexus on a new droplet, follow the steps outlined in [Lecture 2 - Install and Run Nexus on a Cloud Server](https://techworld-with-nana.teachable.com/courses/1108792/lectures/28658559).
+If you need to install Nexus on a server, you can use the following guides for reference:
+
+**Manual installation:** Follow the steps in [Module 6 - Artifact Repository Manager with Nexus](https://github.com/ana-os-mo/nexus-repository-manager).
+**Docker-based installation:** Follow the guide in [Deploy Nexus as a Docker Container](https://github.com/ana-os-mo/containers-with-docker?tab=readme-ov-file#deploy-nexus-as-a-docker-container) to run Nexus using the official Docker image.
 
 **What you'll accomplish:**
 
